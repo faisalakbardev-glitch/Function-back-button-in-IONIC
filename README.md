@@ -9,7 +9,7 @@ import { Platform, IonApp, IonRouterOutlet } from '@ionic/angular/standalone'; /
   templateUrl: 'app.component.html',
   styleUrls: ['app.component.scss'],
   standalone: true, // Pastikan ini true jika projek lu standalone
-  imports: [IonApp, IonRouterOutlet], // 👈 TAMBAHKAN INI BIAR 'ion-app' DIKENALI
+  imports: [IonApp, IonRouterOutlet], // Tambahkan ini agar 'ion-app' dikenali
 })
 export class AppComponent implements OnInit {
 
